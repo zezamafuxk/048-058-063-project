@@ -1,0 +1,6 @@
+print("66202040048")
+print("narongdet")
+print("66202040058")
+print("pakitta")
+print("66202040063")
+print("patcharapon")
